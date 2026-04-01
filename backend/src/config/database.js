@@ -16,6 +16,9 @@ export const pool = mysql.createPool({
   enableKeepAlive: true,
   /** DATE trả về chuỗi YYYY-MM-DD, tránh Date + toISOString() lệch ngày theo múi giờ */
   dateStrings: true,
+  ssl: {
+    rejectUnauthorized: true
+  }
 });
 
 /**
